@@ -4,8 +4,8 @@ terraform {
     bucket = "ashutoshh-tf-test-bucket"
     key = "jtb-remote/terraform.tfstate"
     encrypt = true
-    # region = "ap-south-1"
-    region = var.aws_region_name
+    region = "ap-south-1"
+    # region = var.aws_region_name
     use_lockfile = true
   }
 
